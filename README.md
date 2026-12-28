@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hey 👋! I'm Valerie (or Val) </h1>
   <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api/?username=vonsteer&show_icons=true&theme=great-gatsby">
+    <img src="https://github-stats-extended.vercel.app/api/?username=vonsteer&show_icons=true&theme=great-gatsby">
   </a>
   <br/>
   <p> </p>
